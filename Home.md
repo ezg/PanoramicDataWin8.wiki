@@ -22,12 +22,10 @@ If any of the projects cannot be loaded ("load failed" next to the project name)
 6. Close the configuration manager and build the solution using `CTRL+SHIFT+B`
 
 
-
-
-
-
-### Building the Project
-1. In the root of the repo, open `PanoramicDataWin8.sln` with Visual Studio 2015
-
+### Running the Applicatoin
+1. Open `IDEA.sln`
+2. Make sure "IDEA_REST" is selected in the Run Configuration and hit the `Run` button (the green play button)
+3. Open `PanoramicDataWin8.sln` and hit the `Run` button
+4. Done.
 
 
