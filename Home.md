@@ -13,3 +13,4 @@
 1. In the root of the repo, open `PanoramicDataWin8.sln` with Visual Studio 2015
 
 
+
