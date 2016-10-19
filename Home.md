@@ -10,7 +10,7 @@
 2. Open `IDEA.sln` with Visual Studio 2015
 3. Wait for packages to be restored (check output window in VS)
 If any of the projects cannot be loaded ("load failed" next to the project name), right-click the project and hit "Reload Project"
-4. Build the solutions using `CTRL+SHIFT+B`
+4. Build the solution using `CTRL+SHIFT+B`
 
 ### Building the Frontend
 ### Getting the Repository
