@@ -9,7 +9,7 @@
 1. Clone the repository into your local file system `git clone https://github.com/BrownBigData/IDEA??`
 2. Open `IDEA.sln` with Visual Studio 2015
 3. Wait for packages to be restored (check output window in VS)
-if any of the projects cannot be loaded ("load failed" next to the project name), right-click the project and hit "Reload Project"
+If any of the projects cannot be loaded ("load failed" next to the project name), right-click the project and hit "Reload Project"
 4. Build the solutions using `CTRL+SHIFT+B`
 
 ### Building the Frontend
