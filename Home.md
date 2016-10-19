@@ -24,7 +24,7 @@ If any of the projects cannot be loaded ("load failed" next to the project name)
 
 ### Running the Application
 1. Open `IDEA.sln`
-2. Make sure "IDEA_REST" is selected in the Run Configuration and hit the `Run` button (the green play button)
+2. Make sure "IDEA_REST" is selected in the Run Configuration and hit the `Run` button (the green play button), see [here](https://drive.google.com/file/d/0B0oxSIzCbtUJMnl1Z1JzcThDUXM/view?usp=sharing)
 3. Open `PanoramicDataWin8.sln` and hit the `Run` button
 4. Done.
 
