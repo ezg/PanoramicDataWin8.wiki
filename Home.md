@@ -1,6 +1,6 @@
 ## Setup
 
-### Setting Up Progamming Environment
+### Setting Up the Progamming Environment
 1. Download a git client, such as https://git-scm.com/download/win
 1. Install [Visual Studio 2015 Update 3](https://go.microsoft.com/fwlink/?LinkId=691129)
 2. Install [.NET Core](https://www.microsoft.com/net/core#windows)
