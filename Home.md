@@ -4,7 +4,7 @@
 1. Download a git client, such as https://git-scm.com/download/win
 1. Install [Visual Studio 2015 Update 3](https://go.microsoft.com/fwlink/?LinkId=691129)
 2. Install [.NET Core](https://www.microsoft.com/net/core#windows)
-3. Install [.NET Core 1.0.0 SDK 1.0.0-preview2-003121](https://github.com/aspnet/Tooling/blob/master/known-issues.md#net-core-100-sdk-100-preview2-003121-download-links)
+3. Install [.NET Core 1.0.0 SDK 1.0.0-preview2-003133](https://go.microsoft.com/fwlink/?LinkID=827524)
 
 ### Building the Backend
 1. Clone the repository into your local file system `git clone https://github.com/BrownBigData/IDEA`
